@@ -1,3 +1,4 @@
+import Script from 'next/script';
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
@@ -16,7 +17,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es">
-      <body className={`${inter.className} bg-gray-50`}>
+      <body className={inter.className}>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <header className="py-8">
             <h1 className="text-4xl font-bold text-gray-900 text-center">Adopta un Perrito</h1>
@@ -26,6 +27,7 @@ export default function RootLayout({
             © {new Date().getFullYear()} Adopciones de Perritos
           </footer>
         </div>
+      <Script src="/__inspector__.js" strategy="afterInteractive" />
       </body>
     </html>
   )
